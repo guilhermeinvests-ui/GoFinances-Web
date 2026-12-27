@@ -28,6 +28,14 @@ CSV import fails.
 
 ## Running
 
+Full stack with Docker Compose (database + backend + this frontend) is
+owned by the backend repo — clone both side by side and run
+`docker compose up --build` from `GoFinances`, then open
+http://localhost:3000. This repo's `Dockerfile` builds the app and serves
+it with nginx (with SPA fallback for the `/import` route).
+
+Directly, with the backend already running:
+
 ```bash
 yarn          # install dependencies
 yarn start    # dev server at http://localhost:3000
